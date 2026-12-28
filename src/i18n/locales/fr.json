@@ -189,7 +189,7 @@
         "submit": "Préparer l’email",
         "copy": "Copier l’adresse email",
         "copied": "Adresse copiée",
-        "confirmation": "Votre client mail va s’ouvrir avec le message préparé. Si rien ne s’ouvre, copiez l’adresse et envoyez votre message à matthieu.rocher@me.com.",
+        "confirmation": "Votre client mail va s’ouvrir avec le message préparé. Si rien ne s’ouvre, copiez l’adresse et envoyez votre message à matthieu.rocher@icloud.com.",
         "mailtoSubject": "Contact portfolio",
         "errors": {
             "nameRequired": "Indiquez votre nom.",

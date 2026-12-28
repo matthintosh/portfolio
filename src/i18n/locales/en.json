@@ -189,7 +189,7 @@
         "submit": "Prepare email",
         "copy": "Copy email address",
         "copied": "Email copied",
-        "confirmation": "Your mail client will open with the prepared message. If nothing opens, copy the address and send your message to matthieu.rocher@me.com.",
+        "confirmation": "Your mail client will open with the prepared message. If nothing opens, copy the address and send your message to matthieu.rocher@icloud.com.",
         "mailtoSubject": "Portfolio contact",
         "errors": {
             "nameRequired": "Please enter your name.",
