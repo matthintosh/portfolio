@@ -1,7 +1,18 @@
-# 👋 Hello, I'm Matthieu a software developer
+# Matthieu Rocher — Head of Engineering
 
-This is my portfolio and it's accessible online.
-I love to create amazing app, teach code and more over, learn from other passionate developers to improve my skills.
-Feel free to contact me !
+Portfolio personnel bilingue (FR / EN), déployé sur GitHub Pages.
 
-PS: You can also check the portfolio code if you just want to do so. 😀
+## Développement
+
+```bash
+npm install
+npm run dev
+```
+
+Le site est servi sous `/portfolio`.
+
+## Scripts
+
+- `npm run build` : typecheck puis build de production
+- `npm run lint` : ESLint
+- `npm run preview` : prévisualisation du build

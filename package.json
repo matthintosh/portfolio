@@ -1,7 +1,7 @@
 {
   "name": "portfolio",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -12,16 +12,10 @@
   },
   "dependencies": {
     "@aptabase/react": "^0.3.3",
-    "@heroicons/react": "^2.1.1",
-    "@jdion/tilt-react": "^1.0.0",
-    "@typebot.io/js": "^0.2.85",
-    "@typebot.io/react": "^0.2.85",
     "clsx": "^2.1.1",
     "framer-motion": "^11.16.0",
     "i18next": "^23.10.1",
     "i18next-browser-languagedetector": "^7.2.1",
-    "i18next-http-backend": "^2.5.0",
-    "i18next-resources-to-backend": "^1.2.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-i18next": "^14.1.0",
