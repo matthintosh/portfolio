@@ -21,7 +21,7 @@ function applyTheme(theme: Theme) {
     if (themeColor) {
         themeColor.setAttribute(
             'content',
-            theme === 'dark' ? '#000000' : '#ffffff'
+            theme === 'dark' ? '#111110' : '#FAF9F6'
         )
     }
 }

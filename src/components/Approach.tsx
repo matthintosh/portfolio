@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { FadeIn } from './FadeIn'
+import { SectionHeader } from './SectionHeader'
 
 const pillars = ['leadership', 'ai', 'architecture'] as const
 
@@ -9,23 +10,25 @@ export function Approach() {
     return (
         <section
             id="approche"
-            className="scroll-mt-16 bg-canvas-muted py-20 dark:bg-canvas-dark-muted md:py-28"
+            className="scroll-mt-16 border-t border-line bg-canvas-muted py-20 dark:border-line-dark dark:bg-canvas-dark-muted md:py-28"
         >
             <div className="mx-auto max-w-content px-5 md:px-8">
                 <FadeIn>
-                    <p className="text-[13px] font-medium uppercase tracking-[0.16em] text-ink-secondary dark:text-ink-dark-secondary">
-                        {t('approach.eyebrow')}
-                    </p>
-                    <h2 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tightest md:text-5xl">
-                        {t('approach.title')}
-                    </h2>
+                    <SectionHeader
+                        index="03"
+                        eyebrow={t('approach.eyebrow')}
+                        title={t('approach.title')}
+                    />
                 </FadeIn>
 
                 <div className="mt-12 grid gap-4 md:grid-cols-3">
                     {pillars.map((pillar, index) => (
                         <FadeIn key={pillar} delay={index * 0.05}>
-                            <article className="h-full rounded-[28px] border border-black/5 bg-white p-7 dark:border-white/10 dark:bg-black">
-                                <h3 className="text-xl font-semibold tracking-tight">
+                            <article className="h-full rounded-xl border border-line bg-canvas p-7 transition-colors duration-300 hover:border-accent/40 dark:border-line-dark dark:bg-canvas-dark dark:hover:border-accent-dark/50">
+                                <p className="font-mono text-[12px] text-copper dark:text-copper-dark">
+                                    0{index + 1}
+                                </p>
+                                <h3 className="mt-3 font-serif text-2xl text-ink dark:text-ink-dark">
                                     {t(`approach.items.${pillar}.title`)}
                                 </h3>
                                 <p className="mt-4 text-[15px] leading-relaxed text-ink-secondary dark:text-ink-dark-secondary">

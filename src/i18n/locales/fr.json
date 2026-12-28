@@ -12,15 +12,33 @@
         "closeMenu": "Fermer le menu"
     },
     "hero": {
+        "kickerPlace": "Paris",
+        "kickerRole": "Head of Engineering",
+        "kickerBuilder": "Product Builder",
         "name": "Matthieu Rocher",
+        "headline": "Je conçois des produits, je dirige l’ingénierie, et je fais vivre ce qui est livré.",
         "role": "Head of Engineering",
         "location": "Paris",
         "lead": "Plus de 12 ans à concevoir des produits tech à fort impact, à diriger des équipes d’ingénierie, à bâtir des architectures scalables et à intégrer l’IA au cœur du produit comme du workflow de développement.",
         "contact": "Me contacter",
-        "experience": "Voir le parcours"
+        "experience": "Voir le parcours",
+        "stats": {
+            "years": {
+                "value": "12+ ans",
+                "label": "d’ingénierie, du delivery au leadership"
+            },
+            "pivot": {
+                "value": "2,5 mois",
+                "label": "pour le pivot v1→v2 chez Relief"
+            },
+            "products": {
+                "value": "3 produits",
+                "label": "lancés en production : Lexi, Cadran, Intly"
+            }
+        }
     },
     "highlights": {
-        "eyebrow": "Réalisations phares",
+        "eyebrow": "Impact",
         "title": "Des produits livrés, des équipes qui avancent.",
         "items": {
             "relief": {
@@ -84,7 +102,7 @@
         }
     },
     "approach": {
-        "eyebrow": "Approche & expertise",
+        "eyebrow": "Expertise",
         "title": "Trois piliers, une même exigence de livraison.",
         "items": {
             "leadership": {
@@ -182,7 +200,7 @@
     "contact": {
         "eyebrow": "Contact",
         "title": "Parlons-en.",
-        "lead": "Un projet, un rôle d’ingénierie ou une collaboration\u00a0: écrivez-moi, je vous répondrai directement.",
+        "lead": "Un projet, un rôle d’ingénierie ou une collaboration\u00a0: écrivez\u2011moi, je vous répondrai directement.",
         "name": "Nom",
         "email": "Email",
         "message": "Message",

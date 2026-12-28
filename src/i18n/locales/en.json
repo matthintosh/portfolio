@@ -12,15 +12,33 @@
         "closeMenu": "Close menu"
     },
     "hero": {
+        "kickerPlace": "Paris",
+        "kickerRole": "Head of Engineering",
+        "kickerBuilder": "Product Builder",
         "name": "Matthieu Rocher",
+        "headline": "I design products, lead engineering, and keep what ships alive.",
         "role": "Head of Engineering",
         "location": "Paris",
         "lead": "More than 12 years designing high-impact tech products, leading engineering teams, building scalable architectures, and embedding AI at the core of both the product and the development workflow.",
         "contact": "Get in touch",
-        "experience": "Experience"
+        "experience": "Experience",
+        "stats": {
+            "years": {
+                "value": "12+ years",
+                "label": "of engineering, from delivery to leadership"
+            },
+            "pivot": {
+                "value": "2.5 months",
+                "label": "for the Relief v1→v2 pivot"
+            },
+            "products": {
+                "value": "3 products",
+                "label": "shipped to production: Lexi, Cadran, Intly"
+            }
+        }
     },
     "highlights": {
-        "eyebrow": "Selected work",
+        "eyebrow": "Impact",
         "title": "Products shipped. Teams that deliver.",
         "items": {
             "relief": {
@@ -84,7 +102,7 @@
         }
     },
     "approach": {
-        "eyebrow": "Approach & expertise",
+        "eyebrow": "Expertise",
         "title": "Three pillars, one standard for delivery.",
         "items": {
             "leadership": {

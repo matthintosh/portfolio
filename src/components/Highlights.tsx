@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { RELIEF_URL } from '../lib/constants'
 import { FadeIn } from './FadeIn'
+import { SectionHeader } from './SectionHeader'
 
 export function Highlights() {
     const { t } = useTranslation()
@@ -11,21 +12,20 @@ export function Highlights() {
     return (
         <section
             id="realisations"
-            className="scroll-mt-16 bg-canvas-muted py-20 dark:bg-canvas-dark-muted md:py-28"
+            className="scroll-mt-16 border-t border-line bg-canvas-muted py-20 dark:border-line-dark dark:bg-canvas-dark-muted md:py-28"
         >
             <div className="mx-auto max-w-content px-5 md:px-8">
                 <FadeIn>
-                    <p className="text-[13px] font-medium uppercase tracking-[0.16em] text-ink-secondary dark:text-ink-dark-secondary">
-                        {t('highlights.eyebrow')}
-                    </p>
-                    <h2 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tightest md:text-5xl">
-                        {t('highlights.title')}
-                    </h2>
+                    <SectionHeader
+                        index="01"
+                        eyebrow={t('highlights.eyebrow')}
+                        title={t('highlights.title')}
+                    />
                 </FadeIn>
 
                 <div className="mt-12 grid gap-4">
                     <FadeIn>
-                        <article className="rounded-[28px] border border-black/5 bg-white p-7 md:p-10 dark:border-white/10 dark:bg-black">
+                        <article className="rounded-xl border border-line bg-canvas p-7 transition-colors duration-300 hover:border-accent/40 md:p-10 dark:border-line-dark dark:bg-canvas-dark dark:hover:border-accent-dark/50">
                             <HighlightMeta
                                 company={t('highlights.items.relief.company')}
                                 role={t('highlights.items.relief.role')}
@@ -39,7 +39,7 @@ export function Highlights() {
                             <ul className="mt-6 space-y-3 text-[15px] leading-relaxed text-ink dark:text-ink-dark">
                                 {reliefPoints.map((point) => (
                                     <li key={point} className="flex gap-3">
-                                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-dark" />
+                                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-copper dark:bg-copper-dark" />
                                         <span>{point}</span>
                                     </li>
                                 ))}
@@ -48,9 +48,10 @@ export function Highlights() {
                                 href={RELIEF_URL}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="mt-7 inline-flex text-[15px] font-medium text-accent hover:underline dark:text-accent-dark"
+                                className="mt-7 inline-flex items-center gap-2 text-[15px] font-medium text-accent underline decoration-line underline-offset-4 hover:text-accent-hover dark:text-accent-dark dark:decoration-line-dark dark:hover:text-accent-dark-hover"
                             >
                                 {t('highlights.items.relief.link')}
+                                <span aria-hidden="true">↗</span>
                             </a>
                         </article>
                     </FadeIn>
@@ -102,10 +103,10 @@ function HighlightMeta({
 }) {
     return (
         <div>
-            <p className="text-[13px] text-ink-secondary dark:text-ink-dark-secondary">
+            <p className="font-mono text-[12px] uppercase tracking-[0.12em] text-ink-secondary dark:text-ink-dark-secondary">
                 {period} · {location}
             </p>
-            <h3 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">
+            <h3 className="mt-2 font-serif text-3xl text-ink dark:text-ink-dark">
                 {company}
             </h3>
             <p className="mt-1 text-[15px] text-ink-secondary dark:text-ink-dark-secondary">
@@ -130,7 +131,7 @@ function HighlightCard({
     summary: string
 }) {
     return (
-        <article className="h-full rounded-[28px] border border-black/5 bg-white p-7 dark:border-white/10 dark:bg-black">
+        <article className="h-full rounded-xl border border-line bg-canvas p-7 transition-colors duration-300 hover:border-accent/40 dark:border-line-dark dark:bg-canvas-dark dark:hover:border-accent-dark/50">
             <HighlightMeta
                 company={company}
                 role={role}

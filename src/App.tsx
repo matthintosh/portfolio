@@ -33,7 +33,7 @@ function App() {
         <div className="min-h-screen">
             <a
                 href="#contenu"
-                className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-accent focus:px-4 focus:py-2 focus:text-white"
+                className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-accent focus:px-4 focus:py-2 focus:text-canvas"
             >
                 {i18n.language.startsWith('fr')
                     ? 'Aller au contenu'

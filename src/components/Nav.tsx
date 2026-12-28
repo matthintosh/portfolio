@@ -29,11 +29,11 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
     }
 
     return (
-        <header className="sticky top-0 z-50 border-b border-black/5 bg-white/72 backdrop-blur-xl dark:border-white/10 dark:bg-black/72">
+        <header className="sticky top-0 z-50 border-b border-line bg-canvas/80 backdrop-blur-xl dark:border-line-dark dark:bg-canvas-dark/80">
             <div className="mx-auto flex h-12 max-w-content items-center justify-between px-5 md:h-14 md:px-8">
                 <a
                     href="#contenu"
-                    className="text-[15px] font-semibold tracking-tight text-ink dark:text-ink-dark"
+                    className="font-serif text-[20px] text-ink dark:text-ink-dark"
                 >
                     Matthieu Rocher
                 </a>
@@ -98,7 +98,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
 
             {menuOpen ? (
                 <nav
-                    className="border-t border-black/5 px-5 py-4 lg:hidden dark:border-white/10"
+                    className="border-t border-line px-5 py-4 lg:hidden dark:border-line-dark"
                     aria-label={isFrench ? 'Navigation mobile' : 'Mobile'}
                 >
                     <ul className="flex flex-col gap-3">
@@ -131,16 +131,16 @@ function LanguageSwitch({
 }) {
     return (
         <div
-            className="flex items-center rounded-full border border-black/10 p-0.5 text-[11px] font-medium tracking-wide dark:border-white/15"
+            className="flex items-center rounded-md border border-line p-0.5 font-mono text-[11px] tracking-wide dark:border-line-dark"
             role="group"
             aria-label={label}
         >
             <button
                 type="button"
                 onClick={() => onChange('fr')}
-                className={`rounded-full px-2 py-1 ${
+                className={`rounded-sm px-2 py-1 ${
                     isFrench
-                        ? 'bg-ink text-white dark:bg-ink-dark dark:text-canvas-dark'
+                        ? 'bg-ink text-canvas dark:bg-ink-dark dark:text-canvas-dark'
                         : 'text-ink-secondary dark:text-ink-dark-secondary'
                 }`}
                 aria-pressed={isFrench}
@@ -150,9 +150,9 @@ function LanguageSwitch({
             <button
                 type="button"
                 onClick={() => onChange('en')}
-                className={`rounded-full px-2 py-1 ${
+                className={`rounded-sm px-2 py-1 ${
                     !isFrench
-                        ? 'bg-ink text-white dark:bg-ink-dark dark:text-canvas-dark'
+                        ? 'bg-ink text-canvas dark:bg-ink-dark dark:text-canvas-dark'
                         : 'text-ink-secondary dark:text-ink-dark-secondary'
                 }`}
                 aria-pressed={!isFrench}

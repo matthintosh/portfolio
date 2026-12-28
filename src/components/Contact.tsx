@@ -8,6 +8,7 @@ import {
     validateContact,
 } from '../lib/contact'
 import { FadeIn } from './FadeIn'
+import { SectionHeader } from './SectionHeader'
 
 const emptyFields: ContactFields = {
     name: '',
@@ -58,22 +59,19 @@ export function Contact() {
     return (
         <section
             id="contact"
-            className="scroll-mt-16 bg-canvas-muted py-20 dark:bg-canvas-dark-muted md:py-28"
+            className="scroll-mt-16 border-t border-line bg-canvas-muted py-20 dark:border-line-dark dark:bg-canvas-dark-muted md:py-28"
         >
             <div className="mx-auto grid max-w-content gap-12 px-5 md:grid-cols-[0.9fr_1.1fr] md:px-8">
                 <FadeIn>
-                    <p className="text-[13px] font-medium uppercase tracking-[0.16em] text-ink-secondary dark:text-ink-dark-secondary">
-                        {t('contact.eyebrow')}
-                    </p>
-                    <h2 className="mt-3 text-3xl font-semibold tracking-tightest md:text-5xl">
-                        {t('contact.title')}
-                    </h2>
-                    <p className="mt-5 max-w-md text-lg leading-relaxed text-ink-secondary dark:text-ink-dark-secondary">
-                        {t('contact.lead')}
-                    </p>
+                    <SectionHeader
+                        index="05"
+                        eyebrow={t('contact.eyebrow')}
+                        title={t('contact.title')}
+                        lead={t('contact.lead')}
+                    />
                     <a
                         href={`mailto:${CONTACT_EMAIL}`}
-                        className="mt-6 inline-flex text-[15px] font-medium text-accent hover:underline dark:text-accent-dark"
+                        className="mt-6 inline-flex font-mono text-[14px] text-accent underline decoration-line underline-offset-4 hover:text-accent-hover dark:text-accent-dark dark:decoration-line-dark dark:hover:text-accent-dark-hover"
                     >
                         {CONTACT_EMAIL}
                     </a>
@@ -83,7 +81,7 @@ export function Contact() {
                             onClick={() => {
                                 void copyEmail()
                             }}
-                            className="rounded-full border border-black/10 px-4 py-2 text-[13px] font-medium text-ink transition-colors hover:bg-white dark:border-white/15 dark:text-ink-dark dark:hover:bg-black"
+                            className="rounded-md border border-line px-4 py-2 text-[13px] font-medium text-ink transition-colors hover:bg-canvas dark:border-line-dark dark:text-ink-dark dark:hover:bg-canvas-dark"
                         >
                             {copied ? t('contact.copied') : t('contact.copy')}
                         </button>
@@ -94,7 +92,7 @@ export function Contact() {
                     <form
                         onSubmit={onSubmit}
                         noValidate
-                        className="rounded-[28px] border border-black/5 bg-white p-6 md:p-8 dark:border-white/10 dark:bg-black"
+                        className="rounded-xl border border-line bg-canvas p-6 md:p-8 dark:border-line-dark dark:bg-canvas-dark"
                     >
                         <Field
                             id="name"
@@ -138,7 +136,7 @@ export function Contact() {
                         />
                         <button
                             type="submit"
-                            className="mt-2 inline-flex rounded-full bg-accent px-5 py-2.5 text-[15px] font-medium text-white transition-opacity hover:opacity-90 dark:bg-accent-dark"
+                            className="mt-2 inline-flex rounded-md bg-accent px-5 py-2.5 text-[15px] font-medium text-canvas transition-colors hover:bg-accent-hover dark:bg-accent-dark dark:text-canvas-dark dark:hover:bg-accent-dark-hover"
                         >
                             {t('contact.submit')}
                         </button>
@@ -177,7 +175,7 @@ function Field({
     multiline?: boolean
 }) {
     const sharedClassName =
-        'mt-2 w-full rounded-2xl border border-black/10 bg-white px-4 py-3 text-[15px] text-ink outline-none transition-colors placeholder:text-ink-secondary focus:border-accent dark:border-white/10 dark:bg-black dark:text-ink-dark dark:focus:border-accent-dark'
+        'mt-2 w-full rounded-md border border-line bg-canvas px-4 py-3 text-[15px] text-ink outline-none transition-colors placeholder:text-ink-secondary focus:border-accent dark:border-line-dark dark:bg-canvas-dark dark:text-ink-dark dark:focus:border-accent-dark'
 
     return (
         <div className="mb-4">

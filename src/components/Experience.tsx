@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { FadeIn } from './FadeIn'
+import { SectionHeader } from './SectionHeader'
 
 const experienceIds = [
     'relief',
@@ -18,15 +19,17 @@ export function Experience() {
     const { t } = useTranslation()
 
     return (
-        <section id="parcours" className="scroll-mt-16 py-20 md:py-28">
+        <section
+            id="parcours"
+            className="scroll-mt-16 border-t border-line py-20 dark:border-line-dark md:py-28"
+        >
             <div className="mx-auto max-w-content px-5 md:px-8">
                 <FadeIn>
-                    <p className="text-[13px] font-medium uppercase tracking-[0.16em] text-ink-secondary dark:text-ink-dark-secondary">
-                        {t('experience.eyebrow')}
-                    </p>
-                    <h2 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tightest md:text-5xl">
-                        {t('experience.title')}
-                    </h2>
+                    <SectionHeader
+                        index="04"
+                        eyebrow={t('experience.eyebrow')}
+                        title={t('experience.title')}
+                    />
                 </FadeIn>
 
                 <div className="mt-12">
@@ -40,12 +43,12 @@ export function Experience() {
                                 key={id}
                                 delay={Math.min(index * 0.03, 0.18)}
                             >
-                                <article className="grid gap-3 border-t border-black/10 py-8 md:grid-cols-[11rem_1fr] md:gap-10 dark:border-white/10">
-                                    <p className="text-[13px] text-ink-secondary dark:text-ink-dark-secondary">
+                                <article className="grid gap-3 border-t border-line py-8 md:grid-cols-[12rem_1fr] md:gap-10 dark:border-line-dark">
+                                    <p className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-secondary dark:text-ink-dark-secondary">
                                         {t(`experience.items.${id}.period`)}
                                     </p>
                                     <div>
-                                        <h3 className="text-xl font-semibold tracking-tight">
+                                        <h3 className="font-serif text-2xl text-ink dark:text-ink-dark">
                                             {t(
                                                 `experience.items.${id}.company`
                                             )}

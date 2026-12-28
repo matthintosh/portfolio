@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { CADRAN_URL, LEXI_URL } from '../lib/constants'
 import { FadeIn } from './FadeIn'
+import { SectionHeader } from './SectionHeader'
 
 const products = [
     { id: 'lexi', href: LEXI_URL },
@@ -12,18 +13,18 @@ export function ProductBuilder() {
     const { t } = useTranslation()
 
     return (
-        <section id="product-builder" className="scroll-mt-16 py-20 md:py-28">
+        <section
+            id="product-builder"
+            className="scroll-mt-16 border-t border-line py-20 dark:border-line-dark md:py-28"
+        >
             <div className="mx-auto max-w-content px-5 md:px-8">
                 <FadeIn>
-                    <p className="text-[13px] font-medium uppercase tracking-[0.16em] text-ink-secondary dark:text-ink-dark-secondary">
-                        {t('productBuilder.eyebrow')}
-                    </p>
-                    <h2 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tightest md:text-5xl">
-                        {t('productBuilder.title')}
-                    </h2>
-                    <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-secondary dark:text-ink-dark-secondary">
-                        {t('productBuilder.lead')}
-                    </p>
+                    <SectionHeader
+                        index="02"
+                        eyebrow={t('productBuilder.eyebrow')}
+                        title={t('productBuilder.title')}
+                        lead={t('productBuilder.lead')}
+                    />
                 </FadeIn>
 
                 <div className="mt-12 grid gap-4 md:grid-cols-3">
@@ -82,12 +83,13 @@ function ProductCard({
     linkLabel?: string
 }) {
     return (
-        <article className="flex h-full flex-col rounded-[28px] border border-black/5 bg-canvas-muted p-7 dark:border-white/10 dark:bg-canvas-dark-muted">
+        <article className="flex h-full flex-col rounded-xl border border-line bg-canvas-muted p-7 transition-colors duration-300 hover:border-accent/40 dark:border-line-dark dark:bg-canvas-dark-muted dark:hover:border-accent-dark/50">
             <div className="flex items-start justify-between gap-3">
-                <h3 className="text-2xl font-semibold tracking-tight">
+                <h3 className="font-serif text-3xl text-ink dark:text-ink-dark">
                     {name}
                 </h3>
-                <span className="mt-1 shrink-0 rounded-full border border-black/10 px-2.5 py-1 text-[11px] font-medium tracking-wide text-ink-secondary dark:border-white/15 dark:text-ink-dark-secondary">
+                <span className="mt-1 inline-flex shrink-0 items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-secondary dark:text-ink-dark-secondary">
+                    <span className="h-1.5 w-1.5 rounded-full bg-copper dark:bg-copper-dark" />
                     {status}
                 </span>
             </div>
@@ -105,9 +107,10 @@ function ProductCard({
                     href={href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-auto inline-flex pt-6 text-[15px] font-medium text-accent hover:underline dark:text-accent-dark"
+                    className="mt-auto inline-flex items-center gap-2 pt-6 text-[15px] font-medium text-accent underline decoration-line underline-offset-4 hover:text-accent-hover dark:text-accent-dark dark:decoration-line-dark dark:hover:text-accent-dark-hover"
                 >
                     {linkLabel}
+                    <span aria-hidden="true">↗</span>
                 </a>
             ) : null}
         </article>
