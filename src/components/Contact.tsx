@@ -71,7 +71,7 @@ export function Contact() {
                     />
                     <a
                         href={`mailto:${CONTACT_EMAIL}`}
-                        className="mt-6 inline-flex font-mono text-[14px] text-accent underline decoration-line underline-offset-4 hover:text-accent-hover dark:text-accent-dark dark:decoration-line-dark dark:hover:text-accent-dark-hover"
+                        className="mt-6 inline-flex text-[14px] font-medium text-ink underline decoration-line underline-offset-4 hover:text-ink-secondary dark:text-ink-dark dark:decoration-line-dark dark:hover:text-ink-dark-secondary"
                     >
                         {CONTACT_EMAIL}
                     </a>
@@ -81,7 +81,7 @@ export function Contact() {
                             onClick={() => {
                                 void copyEmail()
                             }}
-                            className="rounded-md border border-line px-4 py-2 text-[13px] font-medium text-ink transition-colors hover:bg-canvas dark:border-line-dark dark:text-ink-dark dark:hover:bg-canvas-dark"
+                            className="rounded-lg border border-line px-4 py-2 text-[13px] font-medium text-ink transition-colors hover:bg-canvas dark:border-line-dark dark:text-ink-dark dark:hover:bg-canvas-dark"
                         >
                             {copied ? t('contact.copied') : t('contact.copy')}
                         </button>
@@ -136,7 +136,7 @@ export function Contact() {
                         />
                         <button
                             type="submit"
-                            className="mt-2 inline-flex rounded-md bg-accent px-5 py-2.5 text-[15px] font-medium text-canvas transition-colors hover:bg-accent-hover dark:bg-accent-dark dark:text-canvas-dark dark:hover:bg-accent-dark-hover"
+                            className="mt-2 inline-flex rounded-lg bg-accent px-4 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-accent-hover dark:bg-accent-dark dark:text-canvas-dark dark:hover:bg-accent-dark-hover"
                         >
                             {t('contact.submit')}
                         </button>
@@ -175,7 +175,7 @@ function Field({
     multiline?: boolean
 }) {
     const sharedClassName =
-        'mt-2 w-full rounded-md border border-line bg-canvas px-4 py-3 text-[15px] text-ink outline-none transition-colors placeholder:text-ink-secondary focus:border-accent dark:border-line-dark dark:bg-canvas-dark dark:text-ink-dark dark:focus:border-accent-dark'
+        'mt-2 w-full rounded-lg border border-line bg-canvas px-4 py-3 text-[15px] text-ink outline-none transition-colors placeholder:text-ink-secondary focus:border-ink dark:border-line-dark dark:bg-canvas-dark-subtle dark:text-ink-dark dark:focus:border-ink-dark'
 
     return (
         <div className="mb-4">

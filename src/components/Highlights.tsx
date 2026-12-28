@@ -25,7 +25,7 @@ export function Highlights() {
 
                 <div className="mt-12 grid gap-4">
                     <FadeIn>
-                        <article className="rounded-xl border border-line bg-canvas p-7 transition-colors duration-300 hover:border-accent/40 md:p-10 dark:border-line-dark dark:bg-canvas-dark dark:hover:border-accent-dark/50">
+                        <article className="rounded-xl border border-line bg-canvas p-7 transition-colors duration-300 hover:border-ink/20 md:p-10 dark:border-line-dark dark:bg-canvas-dark dark:hover:border-ink-dark/25">
                             <HighlightMeta
                                 company={t('highlights.items.relief.company')}
                                 role={t('highlights.items.relief.role')}
@@ -33,13 +33,13 @@ export function Highlights() {
                                 period={t('highlights.items.relief.period')}
                                 location={t('highlights.items.relief.location')}
                             />
-                            <p className="mt-5 max-w-3xl text-lg leading-relaxed text-ink-secondary dark:text-ink-dark-secondary">
+                            <p className="mt-5 max-w-3xl text-base leading-relaxed text-ink-secondary md:text-lg dark:text-ink-dark-secondary">
                                 {t('highlights.items.relief.summary')}
                             </p>
                             <ul className="mt-6 space-y-3 text-[15px] leading-relaxed text-ink dark:text-ink-dark">
                                 {reliefPoints.map((point) => (
                                     <li key={point} className="flex gap-3">
-                                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-copper dark:bg-copper-dark" />
+                                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-ink dark:bg-ink-dark" />
                                         <span>{point}</span>
                                     </li>
                                 ))}
@@ -48,7 +48,7 @@ export function Highlights() {
                                 href={RELIEF_URL}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="mt-7 inline-flex items-center gap-2 text-[15px] font-medium text-accent underline decoration-line underline-offset-4 hover:text-accent-hover dark:text-accent-dark dark:decoration-line-dark dark:hover:text-accent-dark-hover"
+                                className="mt-7 inline-flex items-center gap-2 text-[14px] font-medium text-ink underline decoration-line underline-offset-4 hover:text-ink-secondary dark:text-ink-dark dark:decoration-line-dark dark:hover:text-ink-dark-secondary"
                             >
                                 {t('highlights.items.relief.link')}
                                 <span aria-hidden="true">↗</span>
@@ -103,10 +103,10 @@ function HighlightMeta({
 }) {
     return (
         <div>
-            <p className="font-mono text-[12px] uppercase tracking-[0.12em] text-ink-secondary dark:text-ink-dark-secondary">
+            <p className="text-[13px] text-ink-secondary dark:text-ink-dark-secondary">
                 {period} · {location}
             </p>
-            <h3 className="mt-2 font-serif text-3xl text-ink dark:text-ink-dark">
+            <h3 className="mt-2 text-2xl font-semibold tracking-tight text-ink dark:text-ink-dark">
                 {company}
             </h3>
             <p className="mt-1 text-[15px] text-ink-secondary dark:text-ink-dark-secondary">
@@ -131,7 +131,7 @@ function HighlightCard({
     summary: string
 }) {
     return (
-        <article className="h-full rounded-xl border border-line bg-canvas p-7 transition-colors duration-300 hover:border-accent/40 dark:border-line-dark dark:bg-canvas-dark dark:hover:border-accent-dark/50">
+        <article className="h-full rounded-xl border border-line bg-canvas p-7 transition-colors duration-300 hover:border-ink/20 dark:border-line-dark dark:bg-canvas-dark dark:hover:border-ink-dark/25">
             <HighlightMeta
                 company={company}
                 role={role}

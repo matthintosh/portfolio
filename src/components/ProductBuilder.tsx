@@ -83,13 +83,13 @@ function ProductCard({
     linkLabel?: string
 }) {
     return (
-        <article className="flex h-full flex-col rounded-xl border border-line bg-canvas-muted p-7 transition-colors duration-300 hover:border-accent/40 dark:border-line-dark dark:bg-canvas-dark-muted dark:hover:border-accent-dark/50">
+        <article className="flex h-full flex-col rounded-xl border border-line bg-canvas-muted p-7 transition-colors duration-300 hover:border-ink/20 dark:border-line-dark dark:bg-canvas-dark-muted dark:hover:border-ink-dark/25">
             <div className="flex items-start justify-between gap-3">
-                <h3 className="font-serif text-3xl text-ink dark:text-ink-dark">
+                <h3 className="text-2xl font-semibold tracking-tight text-ink dark:text-ink-dark">
                     {name}
                 </h3>
-                <span className="mt-1 inline-flex shrink-0 items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-secondary dark:text-ink-dark-secondary">
-                    <span className="h-1.5 w-1.5 rounded-full bg-copper dark:bg-copper-dark" />
+                <span className="mt-1 inline-flex shrink-0 items-center gap-1.5 text-[12px] font-medium text-ink-secondary dark:text-ink-dark-secondary">
+                    <span className="h-1.5 w-1.5 rounded-full bg-live" />
                     {status}
                 </span>
             </div>
@@ -107,7 +107,7 @@ function ProductCard({
                     href={href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-auto inline-flex items-center gap-2 pt-6 text-[15px] font-medium text-accent underline decoration-line underline-offset-4 hover:text-accent-hover dark:text-accent-dark dark:decoration-line-dark dark:hover:text-accent-dark-hover"
+                    className="mt-auto inline-flex items-center gap-2 pt-6 text-[14px] font-medium text-ink underline decoration-line underline-offset-4 hover:text-ink-secondary dark:text-ink-dark dark:decoration-line-dark dark:hover:text-ink-dark-secondary"
                 >
                     {linkLabel}
                     <span aria-hidden="true">↗</span>

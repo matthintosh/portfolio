@@ -14,7 +14,7 @@ export function Footer({ theme, onToggleTheme }: FooterProps) {
     return (
         <footer className="border-t border-line py-10 dark:border-line-dark">
             <div className="mx-auto flex max-w-content flex-col gap-6 px-5 md:flex-row md:items-center md:justify-between md:px-8">
-                <p className="font-mono text-[12px] text-ink-secondary dark:text-ink-dark-secondary">
+                <p className="text-[13px] text-ink-secondary dark:text-ink-dark-secondary">
                     {t('footer.copyright')}
                 </p>
                 <div className="flex flex-wrap items-center gap-4 text-[13px]">

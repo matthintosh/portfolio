@@ -24,11 +24,11 @@ export function Approach() {
                 <div className="mt-12 grid gap-4 md:grid-cols-3">
                     {pillars.map((pillar, index) => (
                         <FadeIn key={pillar} delay={index * 0.05}>
-                            <article className="h-full rounded-xl border border-line bg-canvas p-7 transition-colors duration-300 hover:border-accent/40 dark:border-line-dark dark:bg-canvas-dark dark:hover:border-accent-dark/50">
-                                <p className="font-mono text-[12px] text-copper dark:text-copper-dark">
+                            <article className="h-full rounded-xl border border-line bg-canvas p-7 transition-colors duration-300 hover:border-ink/20 dark:border-line-dark dark:bg-canvas-dark dark:hover:border-ink-dark/25">
+                                <p className="text-[13px] font-medium text-ink-secondary dark:text-ink-dark-secondary">
                                     0{index + 1}
                                 </p>
-                                <h3 className="mt-3 font-serif text-2xl text-ink dark:text-ink-dark">
+                                <h3 className="mt-3 text-xl font-semibold tracking-tight text-ink dark:text-ink-dark">
                                     {t(`approach.items.${pillar}.title`)}
                                 </h3>
                                 <p className="mt-4 text-[15px] leading-relaxed text-ink-secondary dark:text-ink-dark-secondary">

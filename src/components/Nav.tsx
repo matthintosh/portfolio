@@ -33,7 +33,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
             <div className="mx-auto flex h-12 max-w-content items-center justify-between px-5 md:h-14 md:px-8">
                 <a
                     href="#contenu"
-                    className="font-serif text-[20px] text-ink dark:text-ink-dark"
+                    className="text-[15px] font-semibold tracking-tight text-ink dark:text-ink-dark"
                 >
                     Matthieu Rocher
                 </a>
@@ -65,7 +65,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
                             onToggleTheme()
                             trackEvent('change_theme')
                         }}
-                        className="inline-flex h-8 w-8 items-center justify-center rounded-full text-ink-secondary transition-colors hover:bg-canvas-muted hover:text-ink dark:text-ink-dark-secondary dark:hover:bg-canvas-dark-muted dark:hover:text-ink-dark"
+                        className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-ink-secondary transition-colors hover:bg-canvas-subtle hover:text-ink dark:text-ink-dark-secondary dark:hover:bg-canvas-dark-subtle dark:hover:text-ink-dark"
                         aria-label={
                             theme === 'dark'
                                 ? t('nav.themeToLight')
@@ -80,7 +80,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
                     </button>
                     <button
                         type="button"
-                        className="inline-flex h-8 w-8 items-center justify-center rounded-full text-ink lg:hidden dark:text-ink-dark"
+                        className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-ink lg:hidden dark:text-ink-dark"
                         aria-expanded={menuOpen}
                         aria-label={
                             menuOpen ? t('nav.closeMenu') : t('nav.openMenu')
@@ -131,16 +131,16 @@ function LanguageSwitch({
 }) {
     return (
         <div
-            className="flex items-center rounded-md border border-line p-0.5 font-mono text-[11px] tracking-wide dark:border-line-dark"
+            className="flex items-center rounded-lg border border-line p-0.5 text-[12px] font-medium dark:border-line-dark"
             role="group"
             aria-label={label}
         >
             <button
                 type="button"
                 onClick={() => onChange('fr')}
-                className={`rounded-sm px-2 py-1 ${
+                className={`rounded-md px-2 py-1 ${
                     isFrench
-                        ? 'bg-ink text-canvas dark:bg-ink-dark dark:text-canvas-dark'
+                        ? 'bg-ink text-white dark:bg-ink-dark dark:text-canvas-dark'
                         : 'text-ink-secondary dark:text-ink-dark-secondary'
                 }`}
                 aria-pressed={isFrench}
@@ -150,9 +150,9 @@ function LanguageSwitch({
             <button
                 type="button"
                 onClick={() => onChange('en')}
-                className={`rounded-sm px-2 py-1 ${
+                className={`rounded-md px-2 py-1 ${
                     !isFrench
-                        ? 'bg-ink text-canvas dark:bg-ink-dark dark:text-canvas-dark'
+                        ? 'bg-ink text-white dark:bg-ink-dark dark:text-canvas-dark'
                         : 'text-ink-secondary dark:text-ink-dark-secondary'
                 }`}
                 aria-pressed={!isFrench}

@@ -44,11 +44,11 @@ export function Experience() {
                                 delay={Math.min(index * 0.03, 0.18)}
                             >
                                 <article className="grid gap-3 border-t border-line py-8 md:grid-cols-[12rem_1fr] md:gap-10 dark:border-line-dark">
-                                    <p className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink-secondary dark:text-ink-dark-secondary">
+                                    <p className="text-[13px] text-ink-secondary dark:text-ink-dark-secondary">
                                         {t(`experience.items.${id}.period`)}
                                     </p>
                                     <div>
-                                        <h3 className="font-serif text-2xl text-ink dark:text-ink-dark">
+                                        <h3 className="text-xl font-semibold tracking-tight text-ink dark:text-ink-dark">
                                             {t(
                                                 `experience.items.${id}.company`
                                             )}

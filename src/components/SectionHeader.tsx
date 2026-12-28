@@ -13,14 +13,14 @@ export function SectionHeader({
 }: SectionHeaderProps) {
     return (
         <div className="max-w-3xl">
-            <p className="font-mono text-[12px] uppercase tracking-[0.16em] text-copper dark:text-copper-dark">
+            <p className="text-[13px] font-medium text-ink-secondary dark:text-ink-dark-secondary">
                 {index} · {eyebrow}
             </p>
-            <h2 className="mt-3 font-serif text-4xl leading-[1.1] text-ink md:text-5xl dark:text-ink-dark">
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink md:text-4xl dark:text-ink-dark">
                 {title}
             </h2>
             {lead ? (
-                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-secondary dark:text-ink-dark-secondary">
+                <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-secondary md:text-lg dark:text-ink-dark-secondary">
                     {lead}
                 </p>
             ) : null}
