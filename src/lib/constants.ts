@@ -1,0 +1,5 @@
+export const CONTACT_EMAIL = 'matthieu.rocher@me.com'
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/matthieu-rocher-gcc'
+export const GITHUB_URL = 'https://github.com/matthintosh'
+export const RELIEF_URL = 'https://www.reliefapp.ai/'
+export const THEME_STORAGE_KEY = 'theme'

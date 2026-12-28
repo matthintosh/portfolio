@@ -1,0 +1,176 @@
+{
+    "nav": {
+        "highlights": "Work",
+        "approach": "Approach",
+        "experience": "Experience",
+        "contact": "Contact",
+        "language": "Language",
+        "themeToDark": "Switch to dark mode",
+        "themeToLight": "Switch to light mode",
+        "openMenu": "Open menu",
+        "closeMenu": "Close menu"
+    },
+    "hero": {
+        "name": "Matthieu Rocher",
+        "role": "Head of Engineering",
+        "location": "Paris",
+        "lead": "More than 12 years designing high-impact tech products, leading engineering teams, building scalable architectures, and embedding AI at the core of both the product and the development workflow.",
+        "contact": "Get in touch",
+        "experience": "Experience"
+    },
+    "highlights": {
+        "eyebrow": "Selected work",
+        "title": "Products shipped. Teams that deliver.",
+        "items": {
+            "relief": {
+                "company": "Relief",
+                "role": "Head of Engineering",
+                "roleNote": "formerly Founding Engineer & interim CTO",
+                "period": "May 2025 – Present",
+                "location": "Paris",
+                "summary": "Relief builds an AI assistant for industrial companies that turns quoting into a lever for growth and margin.",
+                "points": [
+                    "Joined as Founding Engineer and Tech Lead: hiring alongside the CTO, architecture decisions, and Vue.js / Node.js delivery.",
+                    "Stepped in as interim CTO during the pivot: rebuilt the product from scratch, from v1 to v2, in 2.5 months with a team of 3 developers, chose the new stack, and set up the DevOps infrastructure.",
+                    "Embedded AI in the development flow — a complex feature estimated at 2–3 days, designed, tested, and deployed in 1 day — and structured the technical monitoring and quality of AI flows."
+                ],
+                "link": "Visit Relief"
+            },
+            "taketurns": {
+                "company": "TakeTurns",
+                "role": "Founding Engineer",
+                "period": "Oct. 2021 – Feb. 2024",
+                "location": "Paris",
+                "summary": "Designed the full micro-frontend architecture (React) and the real-time middleware layer (Node.js AWS Lambdas and GraphQL subscriptions with optimistic cache)."
+            },
+            "intly": {
+                "company": "Intly",
+                "role": "Creator & Developer",
+                "period": "Sept. 2024",
+                "location": "Personal project",
+                "summary": "A mobile app designed end to end (React Native, Expo, TypeScript, Supabase, push notifications, in-app purchases) that generates personalized children’s stories from their photos."
+            }
+        }
+    },
+    "approach": {
+        "eyebrow": "Approach & expertise",
+        "title": "Three pillars, one standard for delivery.",
+        "items": {
+            "leadership": {
+                "title": "Leadership & Delivery",
+                "body": "Team management, hiring, and fast execution, including the v1 to v2 pivot. A pragmatic method: understand the problem, iterate quickly, challenge decisions, and ship."
+            },
+            "ai": {
+                "title": "AI Engineering & Products",
+                "body": "Structuring and quality of AI flows in production, and AI-augmented development workflows."
+            },
+            "architecture": {
+                "title": "Full-Stack Architecture",
+                "body": "TypeScript, React, Vue.js, Next.js, Node.js, NestJS, GraphQL, AWS, Docker, CI/CD, and Playwright."
+            }
+        }
+    },
+    "experience": {
+        "eyebrow": "Experience",
+        "title": "An engineering path, from delivery to leadership.",
+        "educationLabel": "Education",
+        "items": {
+            "relief": {
+                "company": "Relief",
+                "role": "Head of Engineering",
+                "roleNote": "formerly Founding Engineer & interim CTO",
+                "period": "May 2025 – Present",
+                "location": "Paris",
+                "summary": "Leading engineering for an AI quoting assistant for industrial companies. Hiring, architecture, product pivot, and production AI flows."
+            },
+            "kanda": {
+                "company": "Kanda Health",
+                "role": "Technical Lead Fullstack",
+                "period": "Oct. 2024 – Present",
+                "location": "Paris",
+                "summary": "Set up CI/CD for backend and mobile, rebuilt the legacy NestJS and Prisma backend, shipped a Next.js HR dashboard, and structured product work with Linear."
+            },
+            "intly": {
+                "company": "Intly",
+                "role": "Creator & Developer",
+                "period": "Sept. 2024",
+                "location": "Personal project",
+                "summary": "A mobile app for personalized children’s stories, built with React Native, Expo, and Supabase."
+            },
+            "workadventure": {
+                "company": "WorkAdventure",
+                "role": "Tech Lead Full-Stack",
+                "period": "Feb. 2024 – Jul. 2024",
+                "location": "Paris",
+                "summary": "Migrated chat from XMPP to Matrix (end-to-end encryption, Slack and Discord bridges), integrated Microsoft Teams, and added Playwright E2E tests."
+            },
+            "taketurns": {
+                "company": "TakeTurns",
+                "role": "Founding Engineer",
+                "period": "Oct. 2021 – Feb. 2024",
+                "location": "Paris",
+                "summary": "React micro-frontend architecture and a real-time Node.js AWS Lambdas middleware with GraphQL."
+            },
+            "supgalileeTeaching": {
+                "company": "Sup Galilée",
+                "role": "Advanced Web Programming Instructor",
+                "period": "Nov. 2023 – Dec. 2023",
+                "location": "Second-year engineering program",
+                "summary": "Taught React, TypeScript, Spring Boot, and NestJS."
+            },
+            "tibco": {
+                "company": "TIBCO Orchestra Networks",
+                "role": "Full-Stack Developer, then Customer Success Manager",
+                "period": "Oct. 2017 – Oct. 2021",
+                "location": "Paris",
+                "summary": "Metadata management SaaS (MDM), APIs, and integrations for international clients, including Zurich."
+            },
+            "pwc": {
+                "company": "PwC France",
+                "role": "Data & Analytics Consultant",
+                "period": "Oct. 2016 – Oct. 2017",
+                "location": "Paris",
+                "summary": "Data governance in aerospace and a Python rule engine for the energy sector."
+            },
+            "micropole": {
+                "company": "Micropole",
+                "role": "Software Development Engineer",
+                "period": "Apr. 2014 – Aug. 2016",
+                "location": "Paris",
+                "summary": "Data governance and business applications for retail, luxury, and banking."
+            },
+            "education": {
+                "company": "Education",
+                "role": "Engineering degree in computer science",
+                "period": "2009 – 2014",
+                "location": "Sup Galilée · Université de Sherbrooke",
+                "summary": "Sup Galilée (2009–2014) and Université de Sherbrooke (2013–2014)."
+            }
+        }
+    },
+    "contact": {
+        "eyebrow": "Contact",
+        "title": "Let’s talk.",
+        "lead": "A project, an engineering role, or a collaboration: write to me and I will reply directly.",
+        "name": "Name",
+        "email": "Email",
+        "message": "Message",
+        "submit": "Prepare email",
+        "copy": "Copy email address",
+        "copied": "Email copied",
+        "confirmation": "Your mail client will open with the prepared message. If nothing opens, copy the address and send your message to matthieu.rocher@me.com.",
+        "mailtoSubject": "Portfolio contact",
+        "errors": {
+            "nameRequired": "Please enter your name.",
+            "emailRequired": "Please enter your email.",
+            "emailInvalid": "Please enter a valid email address.",
+            "messageRequired": "Please write a message.",
+            "messageShort": "The message must be at least 12 characters."
+        }
+    },
+    "footer": {
+        "copyright": "© 2026 Matthieu Rocher",
+        "linkedin": "LinkedIn",
+        "github": "GitHub"
+    }
+}

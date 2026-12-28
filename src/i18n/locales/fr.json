@@ -1,0 +1,176 @@
+{
+    "nav": {
+        "highlights": "Réalisations",
+        "approach": "Approche",
+        "experience": "Parcours",
+        "contact": "Contact",
+        "language": "Langue",
+        "themeToDark": "Activer le mode sombre",
+        "themeToLight": "Activer le mode clair",
+        "openMenu": "Ouvrir le menu",
+        "closeMenu": "Fermer le menu"
+    },
+    "hero": {
+        "name": "Matthieu Rocher",
+        "role": "Head of Engineering",
+        "location": "Paris",
+        "lead": "Plus de 12 ans à concevoir des produits tech à fort impact, à diriger des équipes d’ingénierie, à bâtir des architectures scalables et à intégrer l’IA au cœur du produit comme du workflow de développement.",
+        "contact": "Me contacter",
+        "experience": "Voir le parcours"
+    },
+    "highlights": {
+        "eyebrow": "Réalisations phares",
+        "title": "Des produits livrés, des équipes qui avancent.",
+        "items": {
+            "relief": {
+                "company": "Relief",
+                "role": "Head of Engineering",
+                "roleNote": "ex-Founding Engineer & CTO par intérim",
+                "period": "Mai 2025 – Aujourd’hui",
+                "location": "Paris",
+                "summary": "Relief développe un assistant IA pour les industriels, qui transforme le chiffrage en levier de croissance et de marge.",
+                "points": [
+                    "Arrivé comme Founding Engineer et Tech Lead : recrutement aux côtés du CTO, décisions d’architecture, livraison Vue.js et Node.js.",
+                    "CTO par intérim lors du pivot : reconstruction complète du produit, de la v1 à la v2, en 2,5 mois avec une équipe de 3 développeurs, choix de la nouvelle stack et mise en place de l’infrastructure DevOps.",
+                    "Intégration de l’IA dans le flux de développement — une fonctionnalité complexe estimée à 2–3 jours, développée, testée et déployée en 1 jour — et structuration technique du suivi et de la qualité des flux IA."
+                ],
+                "link": "Découvrir Relief"
+            },
+            "taketurns": {
+                "company": "TakeTurns",
+                "role": "Founding Engineer",
+                "period": "Oct. 2021 – Fév. 2024",
+                "location": "Paris",
+                "summary": "Conception complète de l’architecture micro-frontends (React) et de la couche middleware temps réel (AWS Lambdas Node.js et souscriptions GraphQL avec cache optimiste)."
+            },
+            "intly": {
+                "company": "Intly",
+                "role": "Créateur & Développeur",
+                "period": "Sept. 2024",
+                "location": "Projet personnel",
+                "summary": "Application mobile conçue de A à Z (React Native, Expo, TypeScript, Supabase, notifications push, achats in-app) qui génère des histoires personnalisées pour enfants à partir de leurs photos."
+            }
+        }
+    },
+    "approach": {
+        "eyebrow": "Approche & expertise",
+        "title": "Trois piliers, une même exigence de livraison.",
+        "items": {
+            "leadership": {
+                "title": "Leadership & Delivery",
+                "body": "Management d’équipe, recrutement et exécution rapide, notamment lors du pivot v1 vers v2. Une méthode pragmatique : comprendre le problème, itérer vite, challenger les choix et livrer."
+            },
+            "ai": {
+                "title": "Ingénierie & Produits IA",
+                "body": "Structuration et qualité des flux IA en production, et workflows de développement augmentés par l’IA."
+            },
+            "architecture": {
+                "title": "Architecture Full-Stack",
+                "body": "TypeScript, React, Vue.js, Next.js, Node.js, NestJS, GraphQL, AWS, Docker, CI/CD et Playwright."
+            }
+        }
+    },
+    "experience": {
+        "eyebrow": "Parcours",
+        "title": "Une trajectoire d’ingénierie, du delivery au leadership.",
+        "educationLabel": "Formation",
+        "items": {
+            "relief": {
+                "company": "Relief",
+                "role": "Head of Engineering",
+                "roleNote": "ex-Founding Engineer & CTO par intérim",
+                "period": "Mai 2025 – Aujourd’hui",
+                "location": "Paris",
+                "summary": "Direction de l’ingénierie d’un assistant IA de chiffrage pour les industriels. Recrutement, architecture, pivot produit et industrialisation des flux IA."
+            },
+            "kanda": {
+                "company": "Kanda Health",
+                "role": "Technical Lead Fullstack",
+                "period": "Oct. 2024 – Aujourd’hui",
+                "location": "Paris",
+                "summary": "Mise en place de la CI/CD back-end et mobile, refonte du backend legacy NestJS et Prisma, dashboard RH Next.js, et structuration produit avec Linear."
+            },
+            "intly": {
+                "company": "Intly",
+                "role": "Créateur & Développeur",
+                "period": "Sept. 2024",
+                "location": "Projet personnel",
+                "summary": "Application mobile d’histoires personnalisées pour enfants, conçue avec React Native, Expo et Supabase."
+            },
+            "workadventure": {
+                "company": "WorkAdventure",
+                "role": "Tech Lead Full-Stack",
+                "period": "Fév. 2024 – Juil. 2024",
+                "location": "Paris",
+                "summary": "Migration du chat XMPP vers Matrix (chiffrement de bout en bout, ponts Slack et Discord), intégration Microsoft Teams et tests E2E Playwright."
+            },
+            "taketurns": {
+                "company": "TakeTurns",
+                "role": "Founding Engineer",
+                "period": "Oct. 2021 – Fév. 2024",
+                "location": "Paris",
+                "summary": "Architecture micro-front React et middleware AWS Lambdas Node.js avec GraphQL temps réel."
+            },
+            "supgalileeTeaching": {
+                "company": "Sup Galilée",
+                "role": "Enseignant Programmation Web Avancée",
+                "period": "Nov. 2023 – Déc. 2023",
+                "location": "Cycle ingénieur, 2e année",
+                "summary": "Enseignement de React, TypeScript, Spring Boot et NestJS."
+            },
+            "tibco": {
+                "company": "TIBCO Orchestra Networks",
+                "role": "Full-Stack Developer puis Customer Success Manager",
+                "period": "Oct. 2017 – Oct. 2021",
+                "location": "Paris",
+                "summary": "SaaS de gestion de métadonnées (MDM), APIs et intégrations pour des clients internationaux, dont Zurich."
+            },
+            "pwc": {
+                "company": "PwC France",
+                "role": "Consultant Data & Analytics",
+                "period": "Oct. 2016 – Oct. 2017",
+                "location": "Paris",
+                "summary": "Gouvernance de données dans l’aéronautique et moteur de règles Python pour le secteur de l’énergie."
+            },
+            "micropole": {
+                "company": "Micropole",
+                "role": "Ingénieur Développement Logiciel",
+                "period": "Avr. 2014 – Août 2016",
+                "location": "Paris",
+                "summary": "Gouvernance de données et applications métier pour le retail, le luxe et la banque."
+            },
+            "education": {
+                "company": "Formation",
+                "role": "Diplôme d’ingénieur en informatique",
+                "period": "2009 – 2014",
+                "location": "Sup Galilée · Université de Sherbrooke",
+                "summary": "Sup Galilée (2009–2014) et Université de Sherbrooke (2013–2014)."
+            }
+        }
+    },
+    "contact": {
+        "eyebrow": "Contact",
+        "title": "Parlons-en.",
+        "lead": "Un projet, un rôle d’ingénierie ou une collaboration\u00a0: écrivez-moi, je vous répondrai directement.",
+        "name": "Nom",
+        "email": "Email",
+        "message": "Message",
+        "submit": "Préparer l’email",
+        "copy": "Copier l’adresse email",
+        "copied": "Adresse copiée",
+        "confirmation": "Votre client mail va s’ouvrir avec le message préparé. Si rien ne s’ouvre, copiez l’adresse et envoyez votre message à matthieu.rocher@me.com.",
+        "mailtoSubject": "Contact portfolio",
+        "errors": {
+            "nameRequired": "Indiquez votre nom.",
+            "emailRequired": "Indiquez votre email.",
+            "emailInvalid": "Saisissez une adresse email valide.",
+            "messageRequired": "Écrivez un message.",
+            "messageShort": "Le message doit contenir au moins 12 caractères."
+        }
+    },
+    "footer": {
+        "copyright": "© 2026 Matthieu Rocher",
+        "linkedin": "LinkedIn",
+        "github": "GitHub"
+    }
+}

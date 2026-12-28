@@ -1,13 +1,60 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/img/logos/LogoGCC.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Matthieu Rocher - Fullstack developer</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/portfolio/favicon.svg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Matthieu Rocher, Head of Engineering à Paris. Plus de 12 ans à concevoir des produits tech à fort impact, diriger des équipes d’ingénierie et intégrer l’IA au cœur du produit."
+        />
+        <meta name="author" content="Matthieu Rocher" />
+        <meta name="theme-color" content="#ffffff" />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="fr_FR" />
+        <meta property="og:locale:alternate" content="en_US" />
+        <meta
+            property="og:url"
+            content="https://matthintosh.github.io/portfolio/"
+        />
+        <meta
+            property="og:title"
+            content="Matthieu Rocher — Head of Engineering"
+        />
+        <meta
+            property="og:description"
+            content="Head of Engineering à Paris. Produits tech à fort impact, leadership d’équipes d’ingénierie, architectures scalables et IA intégrée au produit comme au workflow de développement."
+        />
+        <meta property="og:site_name" content="Matthieu Rocher" />
+        <meta name="twitter:card" content="summary" />
+        <meta
+            name="twitter:title"
+            content="Matthieu Rocher — Head of Engineering"
+        />
+        <meta
+            name="twitter:description"
+            content="Head of Engineering à Paris. Produits tech à fort impact, leadership d’équipes d’ingénierie et IA intégrée au produit."
+        />
+        <title>Matthieu Rocher — Head of Engineering</title>
+        <script>
+            ;(function () {
+                try {
+                    var stored = localStorage.getItem('theme')
+                    var dark =
+                        stored === 'dark' ||
+                        (!stored &&
+                            window.matchMedia('(prefers-color-scheme: dark)')
+                                .matches)
+                    if (dark) document.documentElement.classList.add('dark')
+                    document.documentElement.style.colorScheme = dark
+                        ? 'dark'
+                        : 'light'
+                } catch (e) {}
+            })()
+        </script>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script type="module" src="/src/main.tsx"></script>
+    </body>
 </html>

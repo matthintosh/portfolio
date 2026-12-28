@@ -2,19 +2,32 @@
 @tailwind components;
 @tailwind utilities;
 
-@font-face {
-    font-family: 'Mona Sans';
-    src:
-        url('/fonts/Mona-Sans.woff2') format('woff2 supports variations'),
-        url('/fonts/Mona-Sans.woff2') format('woff2-variations');
-    font-weight: 200 900;
-    font-stretch: 75% 125%;
+:root {
+    color-scheme: light;
+}
+
+.dark {
+    color-scheme: dark;
 }
 
 html {
-    font-family: 'Mona Sans';
+    scroll-behavior: smooth;
 }
 
-body * {
-    @apply transition-colors duration-500;
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+body {
+    @apply bg-canvas font-sans text-ink antialiased dark:bg-canvas-dark dark:text-ink-dark;
+}
+
+::selection {
+    background: rgba(0, 113, 227, 0.18);
+}
+
+.dark ::selection {
+    background: rgba(41, 151, 255, 0.28);
 }
