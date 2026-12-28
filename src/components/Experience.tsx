@@ -18,10 +18,7 @@ export function Experience() {
     const { t } = useTranslation()
 
     return (
-        <section
-            id="parcours"
-            className="scroll-mt-16 bg-canvas-muted py-20 dark:bg-canvas-dark-muted md:py-28"
-        >
+        <section id="parcours" className="scroll-mt-16 py-20 md:py-28">
             <div className="mx-auto max-w-content px-5 md:px-8">
                 <FadeIn>
                     <p className="text-[13px] font-medium uppercase tracking-[0.16em] text-ink-secondary dark:text-ink-dark-secondary">

@@ -8,6 +8,7 @@ import { Footer } from './components/Footer'
 import { Hero } from './components/Hero'
 import { Highlights } from './components/Highlights'
 import { Nav } from './components/Nav'
+import { ProductBuilder } from './components/ProductBuilder'
 import { useTheme } from './hooks/useTheme'
 
 function App() {
@@ -42,6 +43,7 @@ function App() {
             <main id="contenu">
                 <Hero />
                 <Highlights />
+                <ProductBuilder />
                 <Approach />
                 <Experience />
                 <Contact />

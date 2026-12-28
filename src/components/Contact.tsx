@@ -56,7 +56,10 @@ export function Contact() {
     }
 
     return (
-        <section id="contact" className="scroll-mt-16 py-20 md:py-28">
+        <section
+            id="contact"
+            className="scroll-mt-16 bg-canvas-muted py-20 dark:bg-canvas-dark-muted md:py-28"
+        >
             <div className="mx-auto grid max-w-content gap-12 px-5 md:grid-cols-[0.9fr_1.1fr] md:px-8">
                 <FadeIn>
                     <p className="text-[13px] font-medium uppercase tracking-[0.16em] text-ink-secondary dark:text-ink-dark-secondary">
@@ -80,7 +83,7 @@ export function Contact() {
                             onClick={() => {
                                 void copyEmail()
                             }}
-                            className="rounded-full border border-black/10 px-4 py-2 text-[13px] font-medium text-ink transition-colors hover:bg-canvas-muted dark:border-white/15 dark:text-ink-dark dark:hover:bg-canvas-dark-muted"
+                            className="rounded-full border border-black/10 px-4 py-2 text-[13px] font-medium text-ink transition-colors hover:bg-white dark:border-white/15 dark:text-ink-dark dark:hover:bg-black"
                         >
                             {copied ? t('contact.copied') : t('contact.copy')}
                         </button>
@@ -91,7 +94,7 @@ export function Contact() {
                     <form
                         onSubmit={onSubmit}
                         noValidate
-                        className="rounded-[28px] border border-black/5 bg-canvas-muted p-6 md:p-8 dark:border-white/10 dark:bg-canvas-dark-muted"
+                        className="rounded-[28px] border border-black/5 bg-white p-6 md:p-8 dark:border-white/10 dark:bg-black"
                     >
                         <Field
                             id="name"

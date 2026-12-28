@@ -47,7 +47,7 @@ export function Highlights() {
                             <a
                                 href={RELIEF_URL}
                                 target="_blank"
-                                rel="noreferrer"
+                                rel="noopener noreferrer"
                                 className="mt-7 inline-flex text-[15px] font-medium text-accent hover:underline dark:text-accent-dark"
                             >
                                 {t('highlights.items.relief.link')}
@@ -73,11 +73,11 @@ export function Highlights() {
                         </FadeIn>
                         <FadeIn delay={0.1}>
                             <HighlightCard
-                                company={t('highlights.items.intly.company')}
-                                role={t('highlights.items.intly.role')}
-                                period={t('highlights.items.intly.period')}
-                                location={t('highlights.items.intly.location')}
-                                summary={t('highlights.items.intly.summary')}
+                                company={t('highlights.items.kanda.company')}
+                                role={t('highlights.items.kanda.role')}
+                                period={t('highlights.items.kanda.period')}
+                                location={t('highlights.items.kanda.location')}
+                                summary={t('highlights.items.kanda.summary')}
                             />
                         </FadeIn>
                     </div>

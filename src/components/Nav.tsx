@@ -6,6 +6,7 @@ import { CloseIcon, MenuIcon, MoonIcon, SunIcon } from './Icons'
 
 const links = [
     { href: '#realisations', key: 'nav.highlights' },
+    { href: '#product-builder', key: 'nav.productBuilder' },
     { href: '#approche', key: 'nav.approach' },
     { href: '#parcours', key: 'nav.experience' },
     { href: '#contact', key: 'nav.contact' },
@@ -38,7 +39,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
                 </a>
 
                 <nav
-                    className="hidden items-center gap-7 md:flex"
+                    className="hidden items-center gap-6 lg:flex"
                     aria-label={isFrench ? 'Navigation principale' : 'Primary'}
                 >
                     {links.map((link) => (
@@ -79,7 +80,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
                     </button>
                     <button
                         type="button"
-                        className="inline-flex h-8 w-8 items-center justify-center rounded-full text-ink md:hidden dark:text-ink-dark"
+                        className="inline-flex h-8 w-8 items-center justify-center rounded-full text-ink lg:hidden dark:text-ink-dark"
                         aria-expanded={menuOpen}
                         aria-label={
                             menuOpen ? t('nav.closeMenu') : t('nav.openMenu')
@@ -97,7 +98,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
 
             {menuOpen ? (
                 <nav
-                    className="border-t border-black/5 px-5 py-4 md:hidden dark:border-white/10"
+                    className="border-t border-black/5 px-5 py-4 lg:hidden dark:border-white/10"
                     aria-label={isFrench ? 'Navigation mobile' : 'Mobile'}
                 >
                     <ul className="flex flex-col gap-3">

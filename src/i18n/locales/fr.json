@@ -1,6 +1,7 @@
 {
     "nav": {
         "highlights": "Réalisations",
+        "productBuilder": "Product Builder",
         "approach": "Approche",
         "experience": "Parcours",
         "contact": "Contact",
@@ -43,12 +44,42 @@
                 "location": "Paris",
                 "summary": "Conception complète de l’architecture micro-frontends (React) et de la couche middleware temps réel (AWS Lambdas Node.js et souscriptions GraphQL avec cache optimiste)."
             },
+            "kanda": {
+                "company": "Kanda Health",
+                "role": "Technical Lead Fullstack",
+                "period": "Oct. 2024 – Aujourd’hui",
+                "location": "Paris",
+                "summary": "Mise en place de la CI/CD back-end et mobile, refonte du backend legacy NestJS et Prisma, dashboard RH Next.js, et structuration produit avec Linear."
+            }
+        }
+    },
+    "productBuilder": {
+        "eyebrow": "Product Builder",
+        "title": "Des produits nés d’un vrai besoin terrain.",
+        "lead": "Identifier un besoin métier ou quotidien, concevoir de A à Z, livrer vite et faire vivre des applications utilisées régulièrement en production.",
+        "items": {
+            "lexi": {
+                "name": "Lexi",
+                "status": "En production",
+                "summary": "Logiciel de gestion, avec option IA, conçu pour les avocats français en droit de la famille.",
+                "detail": "Centralise les dossiers (divorces, JAF, liquidations), automatise le suivi et la collecte des pièces à réunir, édite les conventions d’honoraires, chronomètre les diligences et sécurise les provisions et factures. Hébergement UE conforme RGPD et CNB.",
+                "usage": "Utilisé régulièrement en cabinet.",
+                "link": "Découvrir Lexi"
+            },
+            "cadran": {
+                "name": "Cadran",
+                "status": "En production",
+                "summary": "Tableau de bord d’entreprise qui connecte le code (GitHub, Linear), le CRM (Attio) et la finance (Pennylane, Qonto) sur un seul écran — un onglet le matin au lieu de sept.",
+                "detail": "Augmenté par l’IA, avec des réponses sourcées sur les chiffres et les décisions, et un serveur MCP pour Claude et Cursor.",
+                "usage": "Utilisé régulièrement en production.",
+                "link": "Découvrir Cadran"
+            },
             "intly": {
-                "company": "Intly",
-                "role": "Créateur & Développeur",
-                "period": "Sept. 2024",
-                "location": "Projet personnel",
-                "summary": "Application mobile conçue de A à Z (React Native, Expo, TypeScript, Supabase, notifications push, achats in-app) qui génère des histoires personnalisées pour enfants à partir de leurs photos."
+                "name": "Intly",
+                "status": "En production",
+                "summary": "Application mobile IA conçue de A à Z (React Native, Expo, TypeScript, Supabase) qui génère des histoires personnalisées pour enfants à partir de leurs photos.",
+                "detail": "Un produit personnel, pensé pour un usage familial réel, de la conception à la publication.",
+                "usage": "Utilisé régulièrement par les familles."
             }
         }
     },

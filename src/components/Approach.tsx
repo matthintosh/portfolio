@@ -7,7 +7,10 @@ export function Approach() {
     const { t } = useTranslation()
 
     return (
-        <section id="approche" className="scroll-mt-16 py-20 md:py-28">
+        <section
+            id="approche"
+            className="scroll-mt-16 bg-canvas-muted py-20 dark:bg-canvas-dark-muted md:py-28"
+        >
             <div className="mx-auto max-w-content px-5 md:px-8">
                 <FadeIn>
                     <p className="text-[13px] font-medium uppercase tracking-[0.16em] text-ink-secondary dark:text-ink-dark-secondary">
@@ -21,7 +24,7 @@ export function Approach() {
                 <div className="mt-12 grid gap-4 md:grid-cols-3">
                     {pillars.map((pillar, index) => (
                         <FadeIn key={pillar} delay={index * 0.05}>
-                            <article className="h-full rounded-[28px] bg-canvas-muted p-7 dark:bg-canvas-dark-muted">
+                            <article className="h-full rounded-[28px] border border-black/5 bg-white p-7 dark:border-white/10 dark:bg-black">
                                 <h3 className="text-xl font-semibold tracking-tight">
                                     {t(`approach.items.${pillar}.title`)}
                                 </h3>
