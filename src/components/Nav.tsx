@@ -29,7 +29,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
     }
 
     return (
-        <header className="sticky top-0 z-50 border-b border-line bg-canvas/80 backdrop-blur-xl dark:border-line-dark dark:bg-canvas-dark/80">
+        <header className="sticky top-0 z-50 border-b border-line/70 bg-canvas/65 shadow-[0_1px_0_rgba(255,255,255,0.55),0_8px_24px_rgba(9,9,11,0.04)] backdrop-blur-2xl backdrop-saturate-150 dark:border-line-dark/70 dark:bg-canvas-dark/65 dark:shadow-[0_1px_0_rgba(255,255,255,0.04),0_8px_24px_rgba(0,0,0,0.28)]">
             <div className="mx-auto flex h-12 max-w-content items-center justify-between px-5 md:h-14 md:px-8">
                 <a
                     href="#contenu"
@@ -98,7 +98,7 @@ export function Nav({ theme, onToggleTheme }: NavProps) {
 
             {menuOpen ? (
                 <nav
-                    className="border-t border-line px-5 py-4 lg:hidden dark:border-line-dark"
+                    className="border-t border-line/70 bg-canvas/80 px-5 py-4 lg:hidden dark:border-line-dark/70 dark:bg-canvas-dark/80"
                     aria-label={isFrench ? 'Navigation mobile' : 'Mobile'}
                 >
                     <ul className="flex flex-col gap-3">
